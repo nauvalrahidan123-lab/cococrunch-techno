@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manajemen Penjualan Cococrunch & Basreng</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                DEFAULT: '#F59E0B', // Amber 500
+                light: '#FBBF24', // Amber 400
+                dark: '#D97706', // Amber 600
+              },
+              secondary: '#10B981', // Emerald 500
+              background: '#F9FAFB', // Gray 50
+              surface: '#FFFFFF',
+              text: {
+                primary: '#1F2937', // Gray 800
+                secondary: '#6B7280', // Gray 500
+              }
+            },
+          }
+        }
+      }
+    </script>
+  <script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-background text-text-primary">
+    <div id="root"></div>
+    <script type="text/babel" data-presets="react,typescript" data-type="module" src="./index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
